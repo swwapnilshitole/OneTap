@@ -1,0 +1,30 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "types": ["jest"],
+    "baseUrl": ".",
+    "paths": {
+      "@app/*":      ["src/app/*"],
+      "@features/*": ["src/features/*"],
+      "@shared/*":   ["src/shared/*"],
+      "@store/*":    ["src/store/*"],
+      "@services/*": ["src/services/*"],
+      "@i18n/*":     ["src/i18n/*"],
+      "@typings/*":    ["src/types/*"],
+      "@assets/*":   ["assets/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", "src/**/*", "__tests__/**/*"],
+  "exclude": ["**/node_modules", "**/Pods", "android", "ios"]
+}

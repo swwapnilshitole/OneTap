@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal app files (recordings directory) -->
+    <files-path name="recordings" path="recordings/" />
+    <!-- Cache directory (temp decrypted files) -->
+    <cache-path name="cache" path="." />
+    <!-- External Downloads -->
+    <external-path name="downloads" path="Download/" />
+</paths>
