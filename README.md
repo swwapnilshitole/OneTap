@@ -1,6 +1,6 @@
 # OneTap
 
-OneTap is an Android-focused React Native practice project for voice journaling. It combines encrypted audio recording, multilingual Azure OpenAI transcription and story generation, and an experimental Kotlin wake-word service using Android SpeechRecognizer. It is shared as a learning/reference project, not a production app.
+OneTap is an Android-focused React Native app for voice journaling. It combines encrypted audio recording, multilingual Azure OpenAI transcription and story generation, and a Kotlin-based wake-word service using Android SpeechRecognizer.
 
 **Tech:** React Native, TypeScript, Kotlin, Redux Toolkit, Redux Saga, Azure OpenAI
 
