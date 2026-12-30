@@ -1,4 +1,8 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# OneTap
+
+OneTap is an Android-focused React Native practice project for voice journaling. It combines encrypted audio recording, multilingual Azure OpenAI transcription and story generation, and an experimental Kotlin wake-word service using Android SpeechRecognizer. It is shared as a learning/reference project, not a production app.
+
+**Tech:** React Native, TypeScript, Kotlin, Redux Toolkit, Redux Saga, Azure OpenAI
 
 # Getting Started
 
